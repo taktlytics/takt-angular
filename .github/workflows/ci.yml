@@ -39,7 +39,8 @@ jobs:
         working-directory: dist
       - run: pnpm size
   e2e:
-    runs-on: ubuntu-latest
+    # Playwright ne fournit pas encore Chromium pour Ubuntu 26.04 (ubuntu-latest).
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         node: ['24', '26']
