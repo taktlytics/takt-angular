@@ -263,4 +263,4 @@ On a public site, prefer `redactRoutes`: `routeTemplates` merges every article i
 
 ## License
 
-MIT © VSK Studio
+MIT © VSK
